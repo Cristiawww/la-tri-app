@@ -45,6 +45,11 @@ export default function App() {
         {/* Logo y texto flotando sobre la bandera */}
         <View style={estilos.splashOverlay}>
           <Image
+            source={require('./assets/logo_españa.png')}
+            style={estilos.splashLogo}
+            resizeMode="contain"
+          />
+          <Image
             source={require('./assets/logo-tri.png')}
             style={estilos.splashLogo}
             resizeMode="contain"
@@ -70,6 +75,11 @@ export default function App() {
       <ScrollView contentContainerStyle={estilos.scroll}>
 
         {/* Logo del equipo */}
+        <Image
+          source={require('./assets/logo_españa.png')}
+          style={estilos.logo}
+          resizeMode="contain"
+        />
         <Image
           source={require('./assets/logo-tri.png')}
           style={estilos.logo}
