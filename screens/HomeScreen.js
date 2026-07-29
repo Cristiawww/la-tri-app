@@ -5,7 +5,7 @@ export default function HomeScreen() {
     <View style={styles.container}>
 
       <Image
-        source={require('../assets/logo_españa.png')}
+        source={require('../assets/bandera-argentina.png')}
         style={styles.logo}
         resizeMode="contain"
       />
@@ -15,9 +15,14 @@ export default function HomeScreen() {
       </Text>
 
       <Text style={styles.texto}>
-        Aplicación oficial de la Selección Española
+        Seleccion Argentina
       </Text>
-
+      <View style={styles.card}>
+  <Text style={styles.cardTitle}>Bienvenido</Text>
+  <Text style={styles.cardText}>
+    Explora información de la Selección Argentina de Fútbol.
+  </Text>
+</View>
     </View>
   );
 }

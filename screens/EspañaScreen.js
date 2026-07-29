@@ -5,7 +5,7 @@ export default function EspañaScreen() {
     <ScrollView contentContainerStyle={styles.container}>
 
       <Image
-        source={require('../assets/logo_españa.png')}
+        source={require('../assets/bandera-españa.png')}
         style={styles.logo}
         resizeMode="contain"
       />
