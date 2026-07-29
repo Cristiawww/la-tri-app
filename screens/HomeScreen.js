@@ -15,14 +15,28 @@ export default function HomeScreen() {
       </Text>
 
       <Text style={styles.texto}>
-        Seleccion Argentina
+        Selección Argentina
       </Text>
+
       <View style={styles.card}>
-  <Text style={styles.cardTitle}>Bienvenido</Text>
-  <Text style={styles.cardText}>
-    Explora información de la Selección Argentina de Fútbol.
-  </Text>
-</View>
+        <Text style={styles.cardTitle}>Información</Text>
+
+        <Text style={styles.texto}>
+          Explora información de la Selección Argentina de Fútbol.
+        </Text>
+
+        <View style={styles.tarjeta}>
+          <Text style={styles.texto}>👨‍🏫 Director Técnico: Lionel Scaloni</Text>
+          <Text style={styles.texto}>👨‍✈️ Capitán: Lionel Messi</Text>
+          <Text style={styles.texto}>🏆 Copas América: 16</Text>
+          <Text style={styles.texto}>⭐ Jugadores destacados:</Text>
+          <Text style={styles.texto}>• Lionel Messi</Text>
+          <Text style={styles.texto}>• Infantino</Text>
+          <Text style={styles.texto}>• El Var</Text>
+        </View>
+
+      </View>
+
     </View>
   );
 }
@@ -46,13 +60,32 @@ const styles = StyleSheet.create({
   titulo:{
     fontSize:28,
     fontWeight:'bold',
-    color:'#AA151B'
+    color:'#1E3A8A'
   },
 
   texto:{
-    fontSize:18,
-    marginTop:10,
+    fontSize:16,
+    marginTop:8,
     textAlign:'center'
+  },
+
+  card:{
+    backgroundColor:'#FFFFFF',
+    width:'100%',
+    padding:20,
+    borderRadius:15,
+    marginTop:20,
+    elevation:5
+  },
+
+  cardTitle:{
+    fontSize:22,
+    fontWeight:'bold',
+    marginBottom:15
+  },
+
+  tarjeta:{
+    marginTop:15
   }
 
 });

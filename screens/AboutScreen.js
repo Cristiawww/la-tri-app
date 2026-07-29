@@ -3,13 +3,13 @@ import { View, Text, StyleSheet } from 'react-native';
 export default function AboutScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>👨 Acerca de</Text>
+      <Text style={styles.titulo}>👨 Acerca de mi </Text>
 
-      <Text style={styles.texto}>Nombre: TU NOMBRE</Text>
+      <Text style={styles.texto}>Nombre: Cristian Araujo</Text>
       <Text style={styles.texto}>Carrera: Ingeniería en Software</Text>
-      <Text style={styles.texto}>Universidad: TU UNIVERSIDAD</Text>
+      <Text style={styles.texto}>Universidad: Universidad Central del Ecuador</Text>
       <Text style={styles.texto}>
-        Aplicación desarrollada con React Native y Expo.
+       Espero poder pasar y si no es asi gracias por todo, nos veremos en una proxima
       </Text>
     </View>
   );
